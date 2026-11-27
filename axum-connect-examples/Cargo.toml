@@ -4,15 +4,15 @@ version = "0.3.0"
 edition = "2021"
 
 [dependencies]
-anyhow = "1.0.95"
-async-stream = "0.3.6"
+anyhow = "1"
+async-stream = "0.3"
 axum = "0.8"
 axum-connect = { path = "../axum-connect", features = ["axum-extra"] }
-axum-extra = "0.10.0"
-prost = "0.13.5"
-thiserror = "2.0.11"
-tokio = { version = "1.43.0", features = ["full"] }
-tower-http = { version = "0.6.2", features = ["cors"] }
+axum-extra = "0.12"
+prost = "0.14"
+thiserror = "2"
+tokio = { version = "1", features = ["full"] }
+tower-http = { version = "0.7", features = ["cors"] }
 
 [build-dependencies]
 axum-connect-build = { path = "../axum-connect-build" }
